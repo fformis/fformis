@@ -60,18 +60,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fformis&show_icons=true&theme=default&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fformis&layout=compact&hide_border=true&theme=default)
-
-</div>
-
----
-
 <div align="center">
 
 *"Good architecture makes the system easy to understand, easy to develop, easy to maintain, and easy to deploy."*
